@@ -10,8 +10,6 @@ function App() {
       <CardSettings />
       <PersonCard />
       <ArticleCard />
-      <PersonCard />
-      <ArticleCard />
     </main>
   )
 }
