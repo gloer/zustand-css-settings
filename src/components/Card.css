@@ -1,0 +1,12 @@
+.Card {
+    border: 2px solid orange;
+    padding: 2rem;
+    border-radius: 1rem;
+    transition: 1s;
+    background-color: #ffeeee;
+}
+
+.Card h1 {
+    margin: 0;
+    font-size: 1.75rem;
+}
